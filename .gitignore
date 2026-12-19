@@ -1,0 +1,7 @@
+*.csv
+*.pdf
+.DS_Store
+.RData
+.Rhistory
+.vscode
+results/figure-*.tex
